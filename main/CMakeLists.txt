@@ -1,0 +1,10 @@
+idf_component_register(
+    SRCS 
+        main.c
+        signal_generator.c
+    PRIV_REQUIRES 
+        spi_flash 
+        driver
+    INCLUDE_DIRS 
+        ""
+)
